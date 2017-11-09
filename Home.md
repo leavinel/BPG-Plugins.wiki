@@ -61,8 +61,13 @@ http://www.softpedia.com/get/Multimedia/Graphic/Graphic-Viewers/Hamana.shtml
 
 A fast image viewer which supports Susie.
 
+1. Download `BPG-susie-XXXX.7z`
+1. Extract files into the `[program dir]`\DefaultSPIs
+1. Download `BPG-dll-XXXX.7z`
+1. Extract files into `[program dir]` (along with hamana.exe)
+
 ## Imagine (32-bit)
-http://www.nyam.pe.kr/blog/entry/Imagine
+http://www.nyam.pe.kr/dev/imagine/
 
 1. Download `BPG-imagine-XXXX.7z`
 1. Extract files into `[program dir]\Plugin`
@@ -70,7 +75,7 @@ http://www.nyam.pe.kr/blog/entry/Imagine
 1. Extract files into `[program dir]` (along with Imagine.exe)
 
 ## Imagine (64-bit)
-http://www.nyam.pe.kr/blog/entry/Imagine
+http://www.nyam.pe.kr/dev/imagine/
 
 1. Download `BPG-imagine-XXXX-x64.7z`
 1. Extract files into `[program dir]\Plugin`
